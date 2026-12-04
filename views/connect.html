@@ -161,6 +161,11 @@
         <input type="text" id="urlInput" placeholder="https://xxxx.trycloudflare.com" value="{{CURRENT_URL}}" autocomplete="off" />
       </div>
 
+      <div class="form-group">
+        <label for="tokenInput">Revit token</label>
+        <input type="password" id="tokenInput" placeholder="Contents of %APPDATA%\DeepBim-MCP\http-token.txt" autocomplete="off" />
+      </div>
+
       <button class="connect-btn" id="btn" onclick="setUrl()">Connect</button>
 
       <div class="status" id="status"></div>
@@ -180,6 +185,7 @@
   <script>
     async function setUrl() {
       const url = document.getElementById('urlInput').value.trim();
+      const token = document.getElementById('tokenInput').value.trim();
       const btn = document.getElementById('btn');
       const status = document.getElementById('status');
 
@@ -193,7 +199,7 @@
         const res = await fetch('/set-revit-url', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ url })
+          body: JSON.stringify(token ? { url, token } : { url })
         });
         const data = await res.json();
         if (res.ok && data.ok) {
@@ -228,6 +234,9 @@
     }
 
     document.getElementById('urlInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') setUrl();
+    });
+    document.getElementById('tokenInput').addEventListener('keydown', e => {
       if (e.key === 'Enter') setUrl();
     });
   </script>

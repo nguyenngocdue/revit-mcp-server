@@ -5,7 +5,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { registerTools } from "./tools/register.js";
-import { setRevitHttpUrl, getRevitHttpUrl } from "./utils/RevitHttpClient.js";
+import { setRevitHttpUrl, getRevitHttpUrl, hasRevitHttpToken } from "./utils/RevitHttpClient.js";
 import express from "express";
 import cors from "cors";
 import path from "path";
@@ -174,14 +174,18 @@ async function startHttp() {
 
   // Set REVIT_HTTP_URL at runtime — không cần redeploy khi Cloudflare URL thay đổi
   app.post("/set-revit-url", (req, res) => {
-    const { url } = req.body as { url?: string };
+    const { url, token } = req.body as { url?: string; token?: string };
     if (!url || typeof url !== "string" || !url.startsWith("http")) {
       res.status(400).json({ error: "Missing or invalid url" });
       return;
     }
-    setRevitHttpUrl(url.trim());
-    console.error(`[Config] REVIT_HTTP_URL updated to: ${url.trim()}`);
-    res.json({ ok: true, url: url.trim() });
+    if (token !== undefined && typeof token !== "string") {
+      res.status(400).json({ error: "Invalid token" });
+      return;
+    }
+    setRevitHttpUrl(url.trim(), token?.trim());
+    console.error(`[Config] REVIT_HTTP_URL updated to: ${url.trim()}${token ? " (with token)" : ""}`);
+    res.json({ ok: true, url: url.trim(), hasToken: hasRevitHttpToken() });
   });
 
   // Get current REVIT_HTTP_URL

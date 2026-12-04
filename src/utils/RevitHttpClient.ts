@@ -7,11 +7,17 @@
  */
 
 let revitHttpUrl: string | undefined = process.env.REVIT_HTTP_URL;
+let revitHttpToken: string | undefined = process.env.REVIT_HTTP_TOKEN;
 const REVIT_COMMAND_TIMEOUT_MS = 120_000; // 2 phút
 
-/** Cập nhật URL lúc runtime — gọi từ endpoint /set-revit-url */
-export function setRevitHttpUrl(url: string): void {
+/** Cập nhật URL (và token nếu có) lúc runtime — gọi từ endpoint /set-revit-url */
+export function setRevitHttpUrl(url: string, token?: string): void {
   revitHttpUrl = url;
+  if (token !== undefined) revitHttpToken = token || undefined;
+}
+
+export function hasRevitHttpToken(): boolean {
+  return !!revitHttpToken;
 }
 
 export function getRevitHttpUrl(): string | undefined {
@@ -40,9 +46,11 @@ export async function sendRevitCommandHttp(method: string, params: any = {}): Pr
 
   try {
     console.error(`[RevitHTTP] POST ${revitHttpUrl} → ${method}`);
+    const headers: Record<string, string> = { "Content-Type": "application/json" };
+    if (revitHttpToken) headers["X-Revit-Token"] = revitHttpToken;
     const response = await fetch(revitHttpUrl, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers,
       body,
       signal: controller.signal,
     });
