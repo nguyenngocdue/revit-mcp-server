@@ -18,6 +18,8 @@ async function loadRegisterFns(): Promise<RegisterFn[]> {
       (file.endsWith(".ts") || file.endsWith(".js")) &&
       !file.endsWith(".d.ts") &&
       !file.endsWith(".d.ts.map") &&
+      !file.includes(".test.") &&
+      !file.includes(".spec.") &&
       file !== "index.ts" &&
       file !== "index.js" &&
       file !== "register.ts" &&
