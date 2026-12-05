@@ -2,7 +2,7 @@ import { DurableObject } from "cloudflare:workers";
 
 const PORT = 3000;
 const INACTIVITY_TIMEOUT_MS = 10 * 60 * 1000;
-const STAMP_VERSION = "v5b-shop-drawing-kb";
+const STAMP_VERSION = "v5c-kb-public-layer";
 
 export class RevitMcp extends DurableObject {
   constructor(ctx, env) {
