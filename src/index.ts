@@ -6,6 +6,11 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { registerTools } from "./tools/register.js";
 import { setRevitHttpUrl, getRevitHttpUrl, hasRevitHttpToken } from "./utils/RevitHttpClient.js";
+import {
+  storeCaptureImage,
+  getCaptureImage,
+  publicCaptureUrl,
+} from "./utils/CaptureImageStore.js";
 import express from "express";
 import cors from "cors";
 import path from "path";
@@ -42,7 +47,7 @@ const _originalTool = server.tool.bind(server);
 async function startHttp() {
   const app = express();
   app.use(cors());
-  app.use(express.json());
+  app.use(express.json({ limit: "15mb" }));
   app.use(express.static(path.join(__dirname, "..", "public")));
 
   // Health check — Render dùng để kiểm tra service còn sống
@@ -193,6 +198,44 @@ async function startHttp() {
     res.json({ url: getRevitHttpUrl() || null });
   });
 
+  // Short-lived capture hosting — so ChatGPT/Zonix can show screenshots via URL
+  // instead of stuffing megabytes of base64 into tool results (which get truncated).
+  app.post("/api/store-image", (req, res) => {
+    try {
+      const { base64, mimeType, width, height } = (req.body || {}) as {
+        base64?: string;
+        mimeType?: string;
+        width?: number;
+        height?: number;
+      };
+      if (!base64 || typeof base64 !== "string") {
+        res.status(400).json({ error: "Missing base64" });
+        return;
+      }
+      const { id, mimeType: mt } = storeCaptureImage({
+        base64,
+        mimeType,
+        width: typeof width === "number" ? width : undefined,
+        height: typeof height === "number" ? height : undefined,
+      });
+      const imageUrl = publicCaptureUrl(id, mt);
+      res.json({ ok: true, id, imageUrl, mimeType: mt, width, height });
+    } catch (e: any) {
+      res.status(400).json({ error: e?.message || String(e) });
+    }
+  });
+
+  app.get("/i/:file", (req, res) => {
+    const id = String(req.params.file || "").replace(/\.(png|jpe?g|webp)$/i, "");
+    const item = getCaptureImage(id);
+    if (!item) {
+      res.status(404).type("text/plain").send("Capture expired or not found");
+      return;
+    }
+    res.setHeader("Cache-Control", "public, max-age=600");
+    res.type(item.mimeType).send(item.buffer);
+  });
+
   // MCP Streamable HTTP — stateless: fresh server per request
   app.post("/mcp", async (req, res) => {
     const transport = new StreamableHTTPServerTransport({
@@ -212,8 +255,9 @@ async function startHttp() {
   });
 
   const port = parseInt(process.env.PORT || "3000");
-  app.listen(port, () => {
-    console.error(`Revit MCP Server (HTTP/Streamable) listening on port ${port}`);
+  const host = process.env.HOSTNAME || "0.0.0.0";
+  app.listen(port, host, () => {
+    console.error(`Revit MCP Server (HTTP/Streamable) listening on ${host}:${port}`);
   });
 }
 

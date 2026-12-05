@@ -1,0 +1,47 @@
+{
+  "name": "revit-mcp-server",
+  "account_id": "5a4497565f6b6bf9e602d4e2bf055b97",
+  "main": "deploy/cloudflare/src/index.js",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "revit-mcp.deepbim.app",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "MCP_TRANSPORT": "http",
+    "PORT": "3000"
+  },
+  "containers": [
+    {
+      "class_name": "RevitMcp",
+      "name": "revit-mcp",
+      "scheduling_policy": "durable_object",
+      "images": {
+        "base": {
+          "dockerfile": "./Dockerfile",
+          "build_context": "."
+        }
+      }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "REVIT_MCP",
+        "class_name": "RevitMcp"
+      }
+    ]
+  },
+  "exports": {
+    "RevitMcp": {
+      "type": "durable-object",
+      "storage": "sqlite"
+    }
+  }
+}

@@ -4,3 +4,4 @@ build/
 .pnpm-store/
 .cursor/
 nul
+.worktrees/
