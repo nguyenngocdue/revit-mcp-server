@@ -1,0 +1,444 @@
+{
+  "schema": "geo-dim-patterns-v0",
+  "builtAt": "2026-12-05T09:44:12.710244+00:00",
+  "sourceDataset": "/home/hp-fury-nissan/sj-projects/.revit-code-test/dim-dataset/combined-geometry-dims.json",
+  "sampleCount": 115,
+  "projects": [
+    "winslow-250924",
+    "storelocal-261081",
+    "hunter-solace-261125",
+    "hunter-solace-2nd-261125",
+    "foothill-250864"
+  ],
+  "resolver": {
+    "mode": "geometry-knn",
+    "defaultK": 7,
+    "features": [
+      "logW",
+      "logH",
+      "logT",
+      "aspect",
+      "openings",
+      "embedsBin"
+    ]
+  },
+  "clusterCount": 4,
+  "clusters": [
+    {
+      "familyId": "geo-long-0-thick",
+      "memberCount": 77,
+      "centroid": {
+        "widthMm": 21122.5,
+        "heightMm": 5527.4,
+        "thicknessMm": 2346.5,
+        "aspect": 3.993,
+        "openings": 0.0
+      }
+    },
+    {
+      "familyId": "geo-box-0-thick",
+      "memberCount": 21,
+      "centroid": {
+        "widthMm": 5166.3,
+        "heightMm": 4927.7,
+        "thicknessMm": 1943.4,
+        "aspect": 1.06,
+        "openings": 0.0
+      }
+    },
+    {
+      "familyId": "geo-long-0-thin",
+      "memberCount": 10,
+      "centroid": {
+        "widthMm": 4125.6,
+        "heightMm": 1163.0,
+        "thicknessMm": 155.5,
+        "aspect": 3.547,
+        "openings": 0.0
+      }
+    },
+    {
+      "familyId": "geo-box-0-thin",
+      "memberCount": 7,
+      "centroid": {
+        "widthMm": 2081.9,
+        "heightMm": 1120.0,
+        "thicknessMm": 150.0,
+        "aspect": 1.859,
+        "openings": 0.0
+      }
+    }
+  ],
+  "validation": {
+    "leaveOneOut": {
+      "samplesScored": 115,
+      "overall_h_side_acc": 0.805,
+      "overall_v_side_acc": 0.736,
+      "overall_h_offset_mae_mm": 239.8,
+      "crossTokenNeighborRate": 0.096,
+      "k": 7
+    },
+    "crossProject": [
+      {
+        "heldOutProject": "foothill-250864",
+        "probes": 5,
+        "overall_h_side_acc": 0.0,
+        "foreignNeighborShare": 1.0,
+        "example": {
+          "sheet": "219L1P008",
+          "slots": [
+            {
+              "id": "overall_h",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "H",
+              "style": "2.5 MS ARIAL NARROW",
+              "side": "BOTTOM",
+              "offsetOutMm": 564.2,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "overall_v",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "V",
+              "style": "4.0 ARIAL NARROW",
+              "side": "LEFT",
+              "offsetOutMm": 775.9,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "chain_primary",
+              "role": "CHAIN",
+              "axis": "H",
+              "style": "2.5 MS ARIAL NARROW",
+              "side": "BOTTOM",
+              "offsetOutMm": 1200.0,
+              "anchor": "panel_edge",
+              "required": true,
+              "note": "CHAIN references resolved at runtime from openings/edges"
+            }
+          ],
+          "neighbors": [
+            {
+              "sheetNumber": "L1P001",
+              "projectId": "hunter-solace-261125",
+              "markTokenHint": "L1P",
+              "panelClass": "slab_or_long",
+              "distance": 1.3844,
+              "dimCount": 17
+            },
+            {
+              "sheetNumber": "GFC010",
+              "projectId": "hunter-solace-261125",
+              "markTokenHint": "GFC",
+              "panelClass": "columnish",
+              "distance": 1.4082,
+              "dimCount": 12
+            },
+            {
+              "sheetNumber": "GFC001",
+              "projectId": "hunter-solace-261125",
+              "markTokenHint": "GFC",
+              "panelClass": "columnish",
+              "distance": 1.4114,
+              "dimCount": 13
+            }
+          ]
+        }
+      },
+      {
+        "heldOutProject": "hunter-solace-261125",
+        "probes": 5,
+        "overall_h_side_acc": 0.8,
+        "foreignNeighborShare": 1.0,
+        "example": {
+          "sheet": "GFC001",
+          "slots": [
+            {
+              "id": "overall_h",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "H",
+              "style": "4.0 MS GOTHIC SHOP",
+              "side": "TOP",
+              "offsetOutMm": 1759.9,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "overall_v",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "V",
+              "style": "6.0 MS GOTHIC SHOP",
+              "side": "RIGHT",
+              "offsetOutMm": 767.2,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "chain_primary",
+              "role": "CHAIN",
+              "axis": "H",
+              "style": "4.0 MS GOTHIC SHOP",
+              "side": "BOTTOM",
+              "offsetOutMm": 1200.0,
+              "anchor": "panel_edge",
+              "required": true,
+              "note": "CHAIN references resolved at runtime from openings/edges"
+            },
+            {
+              "id": "rl_primary",
+              "role": "RL",
+              "axis": "H",
+              "style": "RL - Shop Drawing_left",
+              "side": "TOP",
+              "offsetOutMm": 1960.7,
+              "anchor": "panel_edge",
+              "required": false
+            }
+          ],
+          "neighbors": [
+            {
+              "sheetNumber": "219GFP025",
+              "projectId": "foothill-250864",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 0.8811,
+              "dimCount": 15
+            },
+            {
+              "sheetNumber": "219GFP012",
+              "projectId": "foothill-250864",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 0.916,
+              "dimCount": 15
+            },
+            {
+              "sheetNumber": "219GFP011",
+              "projectId": "foothill-250864",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 0.9177,
+              "dimCount": 15
+            }
+          ]
+        }
+      },
+      {
+        "heldOutProject": "hunter-solace-2nd-261125",
+        "probes": 5,
+        "overall_h_side_acc": 0.0,
+        "foreignNeighborShare": 1.0,
+        "example": {
+          "sheet": "GFC001",
+          "slots": [
+            {
+              "id": "overall_h",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "H",
+              "style": "4.0 MS GOTHIC SHOP",
+              "side": "BOTTOM",
+              "offsetOutMm": 2624.7,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "overall_v",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "V",
+              "style": "6.0 MS GOTHIC SHOP",
+              "side": "LEFT",
+              "offsetOutMm": 521.7,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "chain_primary",
+              "role": "CHAIN",
+              "axis": "H",
+              "style": "4.0 MS GOTHIC SHOP",
+              "side": "BOTTOM",
+              "offsetOutMm": 1200.0,
+              "anchor": "panel_edge",
+              "required": true,
+              "note": "CHAIN references resolved at runtime from openings/edges"
+            },
+            {
+              "id": "rl_primary",
+              "role": "RL",
+              "axis": "H",
+              "style": "RL - Shop Drawing_left",
+              "side": "BOTTOM",
+              "offsetOutMm": 2400.2,
+              "anchor": "panel_edge",
+              "required": false
+            }
+          ],
+          "neighbors": [
+            {
+              "sheetNumber": "GFP090",
+              "projectId": "storelocal-261081",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 0.547,
+              "dimCount": 13
+            },
+            {
+              "sheetNumber": "226L2P001",
+              "projectId": "winslow-250924",
+              "markTokenHint": "L2P",
+              "panelClass": "slab_or_long",
+              "distance": 1.1167,
+              "dimCount": 15
+            },
+            {
+              "sheetNumber": "226L4P001",
+              "projectId": "winslow-250924",
+              "markTokenHint": "L4P",
+              "panelClass": "slab_or_long",
+              "distance": 1.1168,
+              "dimCount": 15
+            }
+          ]
+        }
+      },
+      {
+        "heldOutProject": "storelocal-261081",
+        "probes": 5,
+        "overall_h_side_acc": 0.0,
+        "foreignNeighborShare": 1.0,
+        "example": {
+          "sheet": "GFP090",
+          "slots": [
+            {
+              "id": "overall_h",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "H",
+              "style": "4.0 ARIAL NARROW",
+              "side": "BOTTOM",
+              "offsetOutMm": 2001.7,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "overall_v",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "V",
+              "style": "4.0 ARIAL NARROW",
+              "side": "RIGHT",
+              "offsetOutMm": 2050.0,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "chain_primary",
+              "role": "CHAIN",
+              "axis": "H",
+              "style": "2.5 MS ARIAL NARROW",
+              "side": "BOTTOM",
+              "offsetOutMm": 1200.0,
+              "anchor": "panel_edge",
+              "required": true,
+              "note": "CHAIN references resolved at runtime from openings/edges"
+            }
+          ],
+          "neighbors": [
+            {
+              "sheetNumber": "GFC018",
+              "projectId": "hunter-solace-2nd-261125",
+              "markTokenHint": "GFC",
+              "panelClass": "columnish",
+              "distance": 0.4786,
+              "dimCount": 16
+            },
+            {
+              "sheetNumber": "GFC020",
+              "projectId": "hunter-solace-2nd-261125",
+              "markTokenHint": "GFC",
+              "panelClass": "columnish",
+              "distance": 0.4786,
+              "dimCount": 13
+            },
+            {
+              "sheetNumber": "GFC019",
+              "projectId": "hunter-solace-2nd-261125",
+              "markTokenHint": "GFC",
+              "panelClass": "columnish",
+              "distance": 0.4806,
+              "dimCount": 13
+            }
+          ]
+        }
+      },
+      {
+        "heldOutProject": "winslow-250924",
+        "probes": 5,
+        "overall_h_side_acc": 1.0,
+        "foreignNeighborShare": 1.0,
+        "example": {
+          "sheet": "226B1P001",
+          "slots": [
+            {
+              "id": "overall_h",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "H",
+              "style": "4.0 ARIAL NARROW",
+              "side": "BOTTOM",
+              "offsetOutMm": 2550.0,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "overall_v",
+              "role": "OVERALL_OR_LARGE",
+              "axis": "V",
+              "style": "4.0 ARIAL NARROW",
+              "side": "RIGHT",
+              "offsetOutMm": 2550.0,
+              "anchor": "panel_edge",
+              "required": true
+            },
+            {
+              "id": "chain_primary",
+              "role": "CHAIN",
+              "axis": "H",
+              "style": "2.5 MS ARIAL NARROW",
+              "side": "BOTTOM",
+              "offsetOutMm": 1200.0,
+              "anchor": "panel_edge",
+              "required": true,
+              "note": "CHAIN references resolved at runtime from openings/edges"
+            }
+          ],
+          "neighbors": [
+            {
+              "sheetNumber": "GFP019",
+              "projectId": "hunter-solace-2nd-261125",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 1.0132,
+              "dimCount": 26
+            },
+            {
+              "sheetNumber": "GFP020",
+              "projectId": "hunter-solace-2nd-261125",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 1.0132,
+              "dimCount": 31
+            },
+            {
+              "sheetNumber": "GFP015",
+              "projectId": "hunter-solace-2nd-261125",
+              "markTokenHint": "GFP",
+              "panelClass": "slab_or_long",
+              "distance": 1.0225,
+              "dimCount": 18
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

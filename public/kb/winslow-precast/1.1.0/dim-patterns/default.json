@@ -1,0 +1,54 @@
+{
+  "familyId": "default",
+  "markToken": "*",
+  "viewRole": "PLAN_AS_CAST",
+  "aliases": [
+    "PLAN",
+    "PLAN AS CAST"
+  ],
+  "basedOnSheets": [],
+  "dimsPerViewMedian": 16,
+  "slots": [
+    {
+      "id": "overall_h",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "H",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "RIGHT",
+      "offsetOutMm": 2063.5,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "overall_v",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "V",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "LEFT",
+      "offsetOutMm": 2063.5,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "chain_primary",
+      "role": "CHAIN",
+      "axis": "H",
+      "style": "4.0 MS GOTHIC SHOP",
+      "side": "BOTTOM",
+      "offsetOutMm": 1200,
+      "anchor": "panel_edge",
+      "required": true,
+      "note": "CHAIN references resolved at runtime from openings/edges"
+    },
+    {
+      "id": "rl_primary",
+      "role": "RL",
+      "axis": "H",
+      "style": "RL - Shop Drawing_left",
+      "side": "RIGHT",
+      "offsetOutMm": 2269.3,
+      "anchor": "panel_edge",
+      "required": false
+    }
+  ]
+}

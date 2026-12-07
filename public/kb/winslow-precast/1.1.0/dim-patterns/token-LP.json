@@ -1,0 +1,71 @@
+{
+  "familyId": "token-LP",
+  "markToken": "LP",
+  "viewRole": "PLAN_AS_CAST",
+  "aliases": [
+    "PLAN",
+    "PLAN AS CAST",
+    "PLAN AS CAST1"
+  ],
+  "basedOnSheets": [
+    "226LP001",
+    "226LP003",
+    "226LP004",
+    "226LP005",
+    "226LP006"
+  ],
+  "dimsPerViewMedian": 15,
+  "roleHistogram": {
+    "CHAIN": 32,
+    "OVERALL_OR_LARGE": 16,
+    "SINGLE": 17
+  },
+  "styleHistogram": {
+    "4.0 MS GOTHIC SHOP": 40,
+    "4.0 MS GOTHIC": 19,
+    "6.0 MS GOTHIC SHOP": 6
+  },
+  "slots": [
+    {
+      "id": "overall_h",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "H",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "TOP",
+      "offsetOutMm": 939.8,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "overall_v",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "V",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "LEFT",
+      "offsetOutMm": 939.8,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "chain_primary",
+      "role": "CHAIN",
+      "axis": "H",
+      "style": "4.0 MS GOTHIC SHOP",
+      "side": "BOTTOM",
+      "offsetOutMm": 1200,
+      "anchor": "panel_edge",
+      "required": true,
+      "note": "CHAIN references resolved at runtime from openings/edges"
+    },
+    {
+      "id": "rl_primary",
+      "role": "RL",
+      "axis": "H",
+      "style": "RL - Shop Drawing_left",
+      "side": "RIGHT",
+      "offsetOutMm": 2269.3,
+      "anchor": "panel_edge",
+      "required": false
+    }
+  ]
+}

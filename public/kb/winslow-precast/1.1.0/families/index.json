@@ -1,0 +1,307 @@
+{
+  "families": [
+    {
+      "id": "token-L2P",
+      "markToken": "L2P",
+      "sampleCount": 106,
+      "basedOnSheets": [
+        "226L2P001",
+        "226L2P001A",
+        "226L2P003",
+        "226L2P006",
+        "226L2P007",
+        "226L2P008",
+        "226L2P009",
+        "226L2P010",
+        "226L2P011",
+        "226L2P012",
+        "226L2P013",
+        "226L2P014"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-GFP",
+      "markToken": "GFP",
+      "sampleCount": 92,
+      "basedOnSheets": [
+        "226GFP001",
+        "226GFP002",
+        "226GFP003",
+        "226GFP006",
+        "226GFP007",
+        "226GFP008",
+        "226GFP009",
+        "226GFP010",
+        "226GFP011",
+        "226GFP012",
+        "226GFP013",
+        "226GFP014"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-L1P",
+      "markToken": "L1P",
+      "sampleCount": 63,
+      "basedOnSheets": [
+        "226L1P001",
+        "226L1P001A",
+        "226L1P002",
+        "226L1P003",
+        "226L1P006",
+        "226L1P008",
+        "226L1P010",
+        "226L1P012",
+        "226L1P014",
+        "226L1P016",
+        "226L1P016A",
+        "226L1P018"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-GFC",
+      "markToken": "GFC",
+      "sampleCount": 58,
+      "basedOnSheets": [
+        "226GFC217",
+        "226GFC218",
+        "226GFC219",
+        "226GFC220",
+        "226GFC221",
+        "226GFC222",
+        "226GFC223",
+        "226GFC224",
+        "226GFC241",
+        "226GFC242",
+        "226GFC243",
+        "226GFC244"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-B2P",
+      "markToken": "B2P",
+      "sampleCount": 55,
+      "basedOnSheets": [
+        "226B2P001",
+        "226B2P002",
+        "226B2P003",
+        "226B2P004",
+        "226B2P006",
+        "226B2P007",
+        "226B2P008",
+        "226B2P009",
+        "226B2P010",
+        "226B2P011",
+        "226B2P012",
+        "226B2P013"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-L4P",
+      "markToken": "L4P",
+      "sampleCount": 55,
+      "basedOnSheets": [
+        "226L4P001",
+        "226L4P001A",
+        "226L4P003",
+        "226L4P006",
+        "226L4P007",
+        "226L4P008",
+        "226L4P009",
+        "226L4P011",
+        "226L4P012",
+        "226L4P013",
+        "226L4P014",
+        "226L4P015"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-B1P",
+      "markToken": "B1P",
+      "sampleCount": 54,
+      "basedOnSheets": [
+        "226B1P001",
+        "226B1P003",
+        "226B1P006",
+        "226B1P008",
+        "226B1P010",
+        "226B1P012",
+        "226B1P014",
+        "226B1P016R",
+        "226B1P018",
+        "226B1P019",
+        "226B1P019A",
+        "226B1P020"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-L3P",
+      "markToken": "L3P",
+      "sampleCount": 54,
+      "basedOnSheets": [
+        "226L3P001",
+        "226L3P001A",
+        "226L3P002",
+        "226L3P003",
+        "226L3P006",
+        "226L3P008",
+        "226L3P010",
+        "226L3P012",
+        "226L3P014",
+        "226L3P016",
+        "226L3P016A",
+        "226L3P018"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-L5P",
+      "markToken": "L5P",
+      "sampleCount": 30,
+      "basedOnSheets": [
+        "226L5P001",
+        "226L5P001A",
+        "226L5P002",
+        "226L5P003",
+        "226L5P006",
+        "226L5P008",
+        "226L5P010",
+        "226L5P012",
+        "226L5P014",
+        "226L5P014A",
+        "226L5P016",
+        "226L5P016A"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-B1C",
+      "markToken": "B1C",
+      "sampleCount": 27,
+      "basedOnSheets": [
+        "226B1C189",
+        "226B1C190",
+        "226B1C191",
+        "226B1C192",
+        "226B1C193",
+        "226B1C194",
+        "226B1C195",
+        "226B1C196",
+        "226B1C197",
+        "226B1C198",
+        "226B1C199",
+        "226B1C200"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-L2C",
+      "markToken": "L2C",
+      "sampleCount": 6,
+      "basedOnSheets": [
+        "226L2C252",
+        "226L2C253",
+        "226L2C254",
+        "226L2C255",
+        "226L2C256",
+        "226L2C257"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-LP",
+      "markToken": "LP",
+      "sampleCount": 5,
+      "basedOnSheets": [
+        "226LP001",
+        "226LP003",
+        "226LP004",
+        "226LP005",
+        "226LP006"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    },
+    {
+      "id": "token-L4C",
+      "markToken": "L4C",
+      "sampleCount": 3,
+      "basedOnSheets": [
+        "226L4C252",
+        "226L4C254",
+        "226L4C255"
+      ],
+      "viewRole": "PLAN_AS_CAST",
+      "aliases": [
+        "PLAN",
+        "PLAN AS CAST",
+        "PLAN AS CAST1"
+      ]
+    }
+  ]
+}

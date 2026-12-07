@@ -1,0 +1,132 @@
+{
+  "viewRole": "PLAN_AS_CAST",
+  "aliases": [
+    "PLAN",
+    "PLAN AS CAST"
+  ],
+  "dimsPerViewMedian": 16,
+  "styles": {
+    "4.0 MS GOTHIC SHOP": 8394,
+    "6.0 MS GOTHIC SHOP": 1188,
+    "RL - Shop Drawing_left": 1111,
+    "RL - SD": 238,
+    "4.0 MS GOTHIC SHOP RED": 146,
+    "HPCE_RL SHOP": 96,
+    "6.0 MS GOTHIC": 76,
+    "Diameter - 4.0mm MS Gothic RED": 73,
+    "4.0 MS GOTHIC": 37,
+    "4.0 MS GOTHIC FIX": 11,
+    "4.0 MS GOTHIC RED": 9,
+    "6.0 MS GOTHIC-no gap": 4
+  },
+  "sideByRole": {
+    "OVERALL_OR_LARGE": {
+      "RIGHT": 951,
+      "BOTTOM": 759,
+      "TOP": 784,
+      "LEFT": 638
+    },
+    "RL": {
+      "RIGHT": 436,
+      "TOP": 363,
+      "BOTTOM": 343,
+      "LEFT": 303
+    },
+    "SINGLE": {
+      "RIGHT": 222,
+      "BOTTOM": 297,
+      "TOP": 235,
+      "LEFT": 114
+    },
+    "THICKNESS_OR_SMALL": {
+      "RIGHT": 87,
+      "TOP": 69,
+      "BOTTOM": 69,
+      "LEFT": 37
+    }
+  },
+  "offsetMmByRole": {
+    "OVERALL_OR_LARGE": {
+      "median": 2063.5,
+      "p25": 1151.8,
+      "p75": 2653.3,
+      "n": 3132
+    },
+    "RL": {
+      "median": 2269.3,
+      "p25": 1795.2,
+      "p75": 2475.5,
+      "n": 1445
+    },
+    "SINGLE": {
+      "median": 2148.2,
+      "p25": 665.9,
+      "p75": 2765.9,
+      "n": 868
+    },
+    "THICKNESS_OR_SMALL": {
+      "median": 2187.9,
+      "p25": 301.3,
+      "p75": 2765.0,
+      "n": 262
+    }
+  },
+  "roles": {
+    "CHAIN": 5678,
+    "SINGLE": 868,
+    "RL": 1445,
+    "OVERALL_OR_LARGE": 3132,
+    "THICKNESS_OR_SMALL": 262
+  },
+  "styleAllowList": [
+    "4.0 MS GOTHIC SHOP",
+    "6.0 MS GOTHIC SHOP",
+    "RL - Shop Drawing_left",
+    "RL - SD",
+    "4.0 MS GOTHIC SHOP RED",
+    "HPCE_RL SHOP"
+  ],
+  "defaultSlots": [
+    {
+      "id": "overall_h",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "H",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "RIGHT",
+      "offsetOutMm": 2063.5,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "overall_v",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "V",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "LEFT",
+      "offsetOutMm": 2063.5,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "chain_primary",
+      "role": "CHAIN",
+      "axis": "H",
+      "style": "4.0 MS GOTHIC SHOP",
+      "side": "BOTTOM",
+      "offsetOutMm": 1200,
+      "anchor": "panel_edge",
+      "required": true,
+      "note": "CHAIN references resolved at runtime from openings/edges"
+    },
+    {
+      "id": "rl_primary",
+      "role": "RL",
+      "axis": "H",
+      "style": "RL - Shop Drawing_left",
+      "side": "RIGHT",
+      "offsetOutMm": 2269.3,
+      "anchor": "panel_edge",
+      "required": false
+    }
+  ]
+}

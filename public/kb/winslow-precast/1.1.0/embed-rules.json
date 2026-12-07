@@ -1,0 +1,121 @@
+{
+  "$comment": "Embed/outline dimension rules learned from the open HPCE project (458 hand-dimensioned panels, 2026-12-07) + ElementIQ ferrule rule. Optional override of EmbedDimPlanner defaults; omit a key to keep the default. viewRoles: first regex match on the view name wins (classes null = all; no match = no generated dims).",
+  "ferruleMinCount": 4,
+  "ferruleInsertChains": true,
+  "pitchToleranceMm": 2.0,
+  "rowToleranceMm": 50.0,
+  "notchMinDepthMm": 400.0,
+  "notchRowToleranceMm": 250.0,
+  "tierBaseMm": 300.0,
+  "tierStepMm": 300.0,
+  "insideOffsetMm": 400.0,
+  "balanceAfterTiers": 3,
+  "overallByPlanner": true,
+  "classPatterns": {
+    "GROUT": [
+      "GROUT"
+    ],
+    "VOIDTUBE": [
+      "VOID TUBE",
+      "VOID_TUBE"
+    ],
+    "CP": [
+      "^CIP",
+      "CAST-IN PLATE",
+      "CAST IN PLATE"
+    ],
+    "LIFTER": [
+      "LIFTER"
+    ],
+    "COUPLER": [
+      "COUPLER"
+    ],
+    "BRACE": [
+      "BRACING",
+      "PROP"
+    ],
+    "FERRULE": [
+      "FERRULE"
+    ],
+    "CENTREMARK": [
+      "CENTRAL PANEL"
+    ]
+  },
+  "styleByClass": {
+    "DEFAULT": "4.0 MS GOTHIC SHOP",
+    "OVERALL": "6.0 MS GOTHIC SHOP"
+  },
+  "sideH": {
+    "GROUT": "BOTTOM",
+    "VOIDTUBE": "TOP",
+    "LIFTER": "TOP",
+    "FERRULE": "INSIDE",
+    "BRACE": "INSIDE",
+    "CENTREMARK": "INSIDE"
+  },
+  "sideV": {
+    "BRACE": "RIGHT",
+    "CENTREMARK": "INSIDE"
+  },
+  "classOrder": [
+    "GROUT",
+    "VOIDTUBE",
+    "CP",
+    "BRACE",
+    "COUPLER",
+    "LIFTER",
+    "FERRULE",
+    "CENTREMARK"
+  ],
+  "viewRoles": [
+    {
+      "name": "PLAN",
+      "match": "^PLAN",
+      "classes": null,
+      "outline": true,
+      "ferruleListUneven": false
+    },
+    {
+      "name": "SECTION",
+      "match": "^(SECTION|[A-Z][0-9]?$)",
+      "classes": [
+        "GROUT"
+      ],
+      "outline": false,
+      "ferruleListUneven": false
+    },
+    {
+      "name": "VIEW",
+      "match": "^VIEW",
+      "classes": [
+        "COUPLER"
+      ],
+      "outline": false,
+      "ferruleListUneven": false
+    },
+    {
+      "name": "REO",
+      "match": "REO|REINFORCEMENT",
+      "classes": [],
+      "outline": false,
+      "ferruleListUneven": false
+    },
+    {
+      "name": "INSERT_DETAIL",
+      "match": "RECESS|FERRULE|DETAIL",
+      "classes": [
+        "FERRULE"
+      ],
+      "outline": false,
+      "ferruleListUneven": true
+    }
+  ],
+  "cutLegs": true,
+  "textStaggerMm": 5.0,
+  "cutLegsClasses": [
+    "LIFTER",
+    "COUPLER",
+    "BRACE",
+    "FERRULE"
+  ]
+}
