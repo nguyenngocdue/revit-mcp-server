@@ -1,0 +1,93 @@
+{
+  "familyId": "geo-long-0-thin",
+  "resolveMode": "geometry-cluster",
+  "clusterKey": "long-0-thin",
+  "viewRole": "PLAN_AS_CAST",
+  "aliases": [
+    "PLAN",
+    "PLAN AS CAST"
+  ],
+  "memberCount": 10,
+  "basedOnSheets": [
+    "219L1P010",
+    "219L1P013",
+    "219L1P023",
+    "219L1P029",
+    "219L1P038",
+    "219L3P010",
+    "219L3P013",
+    "219L3P038",
+    "219L4P010",
+    "219L4P013"
+  ],
+  "projects": [
+    "foothill-250864"
+  ],
+  "centroid": {
+    "widthMm": 4125.6,
+    "heightMm": 1163.0,
+    "thicknessMm": 155.5,
+    "aspect": 3.547,
+    "openings": 0.0
+  },
+  "dimsPerViewMedian": 11.5,
+  "roleHistogram": {
+    "CHAIN": 52,
+    "OVERALL_OR_LARGE": 39,
+    "RL": 20,
+    "SINGLE": 2
+  },
+  "styleHistogram": {
+    "4.0 MS GOTHIC SHOP": 73,
+    "6.0 MS GOTHIC SHOP": 20,
+    "RL - Shop Drawing_left": 20
+  },
+  "slots": [
+    {
+      "id": "overall_h",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "H",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "TOP",
+      "offsetOutMm": 265.4,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "overall_v",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "V",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "RIGHT",
+      "offsetOutMm": 746.7,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "chain_primary",
+      "role": "CHAIN",
+      "axis": "H",
+      "style": "4.0 MS GOTHIC SHOP",
+      "side": "BOTTOM",
+      "offsetOutMm": 1200.0,
+      "anchor": "panel_edge",
+      "required": true,
+      "note": "CHAIN references resolved at runtime from openings/edges"
+    },
+    {
+      "id": "rl_primary",
+      "role": "RL",
+      "axis": "H",
+      "style": "RL - Shop Drawing_left",
+      "side": "RIGHT",
+      "offsetOutMm": 164.2,
+      "anchor": "panel_edge",
+      "required": false
+    }
+  ],
+  "markTokenHints": {
+    "L1P": 5,
+    "L3P": 3,
+    "L4P": 2
+  }
+}

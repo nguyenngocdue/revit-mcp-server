@@ -1,0 +1,83 @@
+{
+  "familyId": "token-L5P",
+  "markToken": "L5P",
+  "viewRole": "PLAN_AS_CAST",
+  "aliases": [
+    "PLAN",
+    "PLAN AS CAST",
+    "PLAN AS CAST1"
+  ],
+  "basedOnSheets": [
+    "226L5P001",
+    "226L5P001A",
+    "226L5P002",
+    "226L5P003",
+    "226L5P006",
+    "226L5P008",
+    "226L5P010",
+    "226L5P012",
+    "226L5P014",
+    "226L5P014A",
+    "226L5P016",
+    "226L5P016A"
+  ],
+  "dimsPerViewMedian": 13.5,
+  "roleHistogram": {
+    "OVERALL_OR_LARGE": 94,
+    "CHAIN": 144,
+    "RL": 41,
+    "THICKNESS_OR_SMALL": 13,
+    "SINGLE": 30
+  },
+  "styleHistogram": {
+    "4.0 MS GOTHIC SHOP": 235,
+    "6.0 MS GOTHIC SHOP": 37,
+    "RL - Shop Drawing_left": 33,
+    "RL - SD": 8,
+    "4.0 MS GOTHIC SHOP RED": 6,
+    "Diameter - 4.0mm MS Gothic RED": 3
+  },
+  "slots": [
+    {
+      "id": "overall_h",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "H",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "BOTTOM",
+      "offsetOutMm": 2094.4,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "overall_v",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "V",
+      "style": "6.0 MS GOTHIC SHOP",
+      "side": "RIGHT",
+      "offsetOutMm": 2094.4,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "chain_primary",
+      "role": "CHAIN",
+      "axis": "H",
+      "style": "4.0 MS GOTHIC SHOP",
+      "side": "BOTTOM",
+      "offsetOutMm": 1200,
+      "anchor": "panel_edge",
+      "required": true,
+      "note": "CHAIN references resolved at runtime from openings/edges"
+    },
+    {
+      "id": "rl_primary",
+      "role": "RL",
+      "axis": "H",
+      "style": "RL - Shop Drawing_left",
+      "side": "BOTTOM",
+      "offsetOutMm": 2027.5,
+      "anchor": "panel_edge",
+      "required": false
+    }
+  ]
+}

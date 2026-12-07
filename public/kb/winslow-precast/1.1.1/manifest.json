@@ -1,0 +1,27 @@
+{
+  "kbId": "winslow-precast",
+  "version": "1.1.1",
+  "schemaVersion": 1,
+  "sourceProject": "250924 - The Winslow - Central",
+  "createdAt": "2026-12-05T00:12:13.628403+00:00",
+  "viewRoles": [
+    "PLAN_AS_CAST"
+  ],
+  "aliases": {
+    "PLAN": "PLAN_AS_CAST",
+    "PLAN AS CAST": "PLAN_AS_CAST"
+  },
+  "familyCount": 13,
+  "sheetSamplesScanned": 649,
+  "notes": [
+    "Coordinates are panel-relative (side + offsetOutMm).",
+    "visuals/ empty in 1.0.0 \u2014 capture via export_shop_drawing_kb later.",
+    "CHAIN slots need runtime anchors; overall H/V are primary for first apply.",
+    "geo-patterns/: geometry clusters + knn resolver (build-geo-dim-patterns.py). Prefer resolveMode=geometry-knn at runtime for cold start."
+  ],
+  "geoPatternCount": 4,
+  "geoResolver": "geometry-knn-v0",
+  "changelog": [
+    "1.1.1 (2026-12-07): embed-rules.json \u2014 ElementIQ embed chains (ferrule N @ s, CP edge-to-edge, tube/lifter centre-to-centre)"
+  ]
+}

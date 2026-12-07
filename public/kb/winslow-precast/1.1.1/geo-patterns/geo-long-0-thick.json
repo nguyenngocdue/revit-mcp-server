@@ -1,0 +1,124 @@
+{
+  "familyId": "geo-long-0-thick",
+  "resolveMode": "geometry-cluster",
+  "clusterKey": "long-0-thick",
+  "viewRole": "PLAN_AS_CAST",
+  "aliases": [
+    "PLAN",
+    "PLAN AS CAST"
+  ],
+  "memberCount": 77,
+  "basedOnSheets": [
+    "226B1P001",
+    "226B2P001",
+    "226L4P001",
+    "226GFP001",
+    "226L1P001",
+    "226L2P001",
+    "GFP090",
+    "GFP010",
+    "GFP040",
+    "GFC236",
+    "GFC237",
+    "GFC001",
+    "GFC020",
+    "GFC010",
+    "L1P001",
+    "GFC001",
+    "GFC002",
+    "GFC003",
+    "GFC004",
+    "GFC005",
+    "GFC006",
+    "GFC007",
+    "GFC008",
+    "GFC009"
+  ],
+  "projects": [
+    "foothill-250864",
+    "hunter-solace-261125",
+    "hunter-solace-2nd-261125",
+    "storelocal-261081",
+    "winslow-250924"
+  ],
+  "centroid": {
+    "widthMm": 21122.5,
+    "heightMm": 5527.4,
+    "thicknessMm": 2346.5,
+    "aspect": 3.993,
+    "openings": 0.0
+  },
+  "dimsPerViewMedian": 18.0,
+  "roleHistogram": {
+    "CHAIN": 730,
+    "OVERALL_OR_LARGE": 399,
+    "RL": 76,
+    "SINGLE": 187
+  },
+  "styleHistogram": {
+    "2.5 MS ARIAL NARROW": 547,
+    "4.0 MS GOTHIC SHOP": 437,
+    "4.0 ARIAL NARROW": 95,
+    "RL - Shop Drawing_left": 62,
+    "6.0 MS GOTHIC SHOP": 58,
+    "1. BOP - SD": 46,
+    "1. TOP - SD": 43,
+    "2.5 MS ARIAL NARROW_FIX": 42,
+    "2.5 MS GOTHIC": 30,
+    "RL - SD": 14,
+    "4.0 MS GOTHIC SHOP RED": 14,
+    "2.5 MS ARIAL NARROW RED": 2
+  },
+  "slots": [
+    {
+      "id": "overall_h",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "H",
+      "style": "4.0 MS GOTHIC SHOP",
+      "side": "TOP",
+      "offsetOutMm": 1824.4,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "overall_v",
+      "role": "OVERALL_OR_LARGE",
+      "axis": "V",
+      "style": "4.0 ARIAL NARROW",
+      "side": "RIGHT",
+      "offsetOutMm": 2002.3,
+      "anchor": "panel_edge",
+      "required": true
+    },
+    {
+      "id": "chain_primary",
+      "role": "CHAIN",
+      "axis": "H",
+      "style": "2.5 MS ARIAL NARROW",
+      "side": "BOTTOM",
+      "offsetOutMm": 1200.0,
+      "anchor": "panel_edge",
+      "required": true,
+      "note": "CHAIN references resolved at runtime from openings/edges"
+    },
+    {
+      "id": "rl_primary",
+      "role": "RL",
+      "axis": "H",
+      "style": "RL - Shop Drawing_left",
+      "side": "TOP",
+      "offsetOutMm": 1963.2,
+      "anchor": "panel_edge",
+      "required": false
+    }
+  ],
+  "markTokenHints": {
+    "B1P": 1,
+    "B2P": 1,
+    "L4P": 7,
+    "GFP": 36,
+    "L1P": 2,
+    "L2P": 6,
+    "GFC": 24
+  }
+}
